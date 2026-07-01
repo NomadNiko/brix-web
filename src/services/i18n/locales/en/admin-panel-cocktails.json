@@ -1,0 +1,35 @@
+{
+  "title": "Cocktails",
+  "table": {
+    "column1": "Name",
+    "column2": "Category",
+    "column3": "Glassware",
+    "column4": "Ingredients"
+  },
+  "actions": {
+    "create": "Add Cocktail",
+    "edit": "Edit",
+    "view": "View",
+    "delete": "Delete"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Delete Cocktail",
+      "message": "Are you sure you want to delete this cocktail?"
+    }
+  },
+  "filter": {
+    "actions": {
+      "filter": "Filter",
+      "apply": "Apply"
+    },
+    "inputs": {
+      "category": {
+        "label": "Category"
+      },
+      "search": {
+        "label": "Search"
+      }
+    }
+  }
+}

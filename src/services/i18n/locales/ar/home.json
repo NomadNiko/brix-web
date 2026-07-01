@@ -1,0 +1,18 @@
+{
+  "title": "Home",
+  "description": "Welcome to the Brix Admin Console.",
+  "privacyPolicy": "Privacy Policy",
+  "loading": "Loading ...",
+  "welcome": {
+    "title": "Aloha! Please log in to access the Brix App Admin Console.",
+    "message": "This console is for staff use. Sign in to manage cocktails, announcements, and more.",
+    "signIn": "Sign In",
+    "builtBy": "Built by",
+    "tagline": "A free project made with aloha for friends. Need software built? Get in touch."
+  },
+  "announcements": {
+    "title": "Announcements",
+    "empty": "No announcements yet.",
+    "postedBy": "Posted by"
+  }
+}

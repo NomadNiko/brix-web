@@ -1,0 +1,71 @@
+{
+  "title": "Edit Cocktail",
+  "actions": {
+    "submit": "Save",
+    "cancel": "Cancel",
+    "addIngredient": "Add Ingredient",
+    "addStep": "Add Step",
+    "removeIngredient": "Remove",
+    "removeStep": "Remove"
+  },
+  "inputs": {
+    "name": {
+      "label": "Name",
+      "validation": {
+        "required": "Name is required"
+      }
+    },
+    "description": {
+      "label": "Description"
+    },
+    "category": {
+      "label": "Category"
+    },
+    "glassware": {
+      "label": "Glassware",
+      "validation": {
+        "required": "Glassware is required"
+      }
+    },
+    "imageUrl": {
+      "label": "Image URL"
+    },
+    "notes": {
+      "label": "Notes"
+    },
+    "ingredients": {
+      "label": "Ingredients",
+      "name": "Ingredient Name",
+      "type": "Type",
+      "amount": "Amount",
+      "unitType": "Unit",
+      "quantity": "Quantity",
+      "displayNote": "Note",
+      "typeOptions": {
+        "measured": "Measured",
+        "garnish": "Garnish"
+      },
+      "unitOptions": {
+        "volume": "Volume (ml)",
+        "weight": "Weight (g)"
+      },
+      "validation": {
+        "minItems": "At least one ingredient is required",
+        "nameRequired": "Ingredient name is required"
+      }
+    },
+    "instructions": {
+      "label": "Instructions",
+      "text": "Step Text",
+      "validation": {
+        "minItems": "At least one instruction is required",
+        "textRequired": "Step text is required"
+      }
+    }
+  },
+  "alerts": {
+    "cocktail": {
+      "success": "Cocktail has been updated successfully"
+    }
+  }
+}

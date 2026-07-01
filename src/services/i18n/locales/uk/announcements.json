@@ -1,0 +1,76 @@
+{
+  "title": "Announcements",
+  "empty": "No announcements yet.",
+  "postedBy": "Posted by",
+  "actions": {
+    "create": "New Announcement",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Delete Announcement",
+      "message": "Are you sure you want to delete this announcement?"
+    }
+  },
+  "create": {
+    "title": "Create Announcement",
+    "actions": {
+      "submit": "Post",
+      "cancel": "Cancel"
+    },
+    "inputs": {
+      "title": {
+        "label": "Title",
+        "validation": {
+          "required": "Title is required"
+        }
+      },
+      "message": {
+        "label": "Message",
+        "validation": {
+          "required": "Message is required"
+        }
+      },
+      "imageUrl": {
+        "label": "Image URL (optional)"
+      },
+      "date": {
+        "label": "Date (optional, defaults to now)"
+      }
+    },
+    "alerts": {
+      "success": "Announcement posted successfully"
+    }
+  },
+  "edit": {
+    "title": "Edit Announcement",
+    "actions": {
+      "submit": "Save",
+      "cancel": "Cancel"
+    },
+    "inputs": {
+      "title": {
+        "label": "Title",
+        "validation": {
+          "required": "Title is required"
+        }
+      },
+      "message": {
+        "label": "Message",
+        "validation": {
+          "required": "Message is required"
+        }
+      },
+      "imageUrl": {
+        "label": "Image URL (optional)"
+      },
+      "date": {
+        "label": "Date"
+      }
+    },
+    "alerts": {
+      "success": "Announcement updated successfully"
+    }
+  }
+}
